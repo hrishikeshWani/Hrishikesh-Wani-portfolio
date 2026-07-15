@@ -135,19 +135,6 @@ export default function Hero({ onContactClick, onExploreClick }: HeroProps) {
           </button>
         </div>
       </div>
-
-      {/* Floating scroll indicator at bottom */}
-      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 select-none animate-[bounce_2s_infinite]">
-        <button
-          onClick={onExploreClick}
-          className="flex flex-col items-center gap-2 cursor-pointer focus:outline-none text-slate-500 hover:text-emerald-400 transition-colors"
-        >
-          <span className="font-mono text-[10px] tracking-[0.3em] uppercase">
-            Scroll to Explore
-          </span>
-          <ArrowDown className="w-4 h-4 text-slate-600 hover:text-emerald-400 transition-colors" />
-        </button>
-      </div>
     </section>
   );
 }

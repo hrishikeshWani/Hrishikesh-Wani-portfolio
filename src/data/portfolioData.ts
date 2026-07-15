@@ -55,29 +55,29 @@ export const stats: StatItem[] = [
 export const projects: Project[] = [
   {
     id: "project-1",
-    name: "Aether Analytics Dashboard",
-    description: "An elegant, high-performance real-time analytics engine that processes millions of request logs, mapping traffic flows with interactive graphs and modern, hardware-accelerated layouts.",
-    techStack: ["React", "TypeScript", "Tailwind CSS", "Node.js"],
-    githubUrl: "https://github.com/hrishikeshWani",
-    liveUrl: "https://github.com/hrishikeshWani",
+    name: "PulsePoint",
+    description: "An advanced, real-time health monitoring and emergency response network designed to streamline patient triaging, track vitals, and connect citizens to essential healthcare facilities instantly.",
+    techStack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Node.js"],
+    githubUrl: "https://github.com/mananmmaisheri/PulsePoint",
+    liveUrl: "https://pulse-point-rust.vercel.app/",
     imageUrl: "/src/assets/images/project_dashboard_1784111680155.jpg"
   },
   {
     id: "project-2",
-    name: "Aurora Markdown Editor",
-    description: "A distraction-free, local-first markdown editor featuring real-time visual rendering, auto-saving clusters, and elegant custom styles reminiscent of the Northern Lights.",
-    techStack: ["React", "Vite", "Tailwind CSS", "Motion"],
-    githubUrl: "https://github.com/hrishikeshWani",
-    liveUrl: "https://github.com/hrishikeshWani",
+    name: "ClaimWise",
+    description: "An automated, AI-driven insurance claim validation system. It processes claim forms, parses policy details, detects anomalies, and facilitates seamless billing with exceptional precision.",
+    techStack: ["React", "Python", "Flask", "Tailwind CSS", "ML Models"],
+    githubUrl: "https://github.com/dikshachaudhari24-max/ClaimWise",
+    liveUrl: "https://github.com/dikshachaudhari24-max/ClaimWise",
     imageUrl: "/src/assets/images/project_editor_1784111696480.jpg"
   },
   {
     id: "project-3",
-    name: "Nexus AI Orchestrator",
-    description: "A self-governing local developer tool that crawls, indexes, and refactors complex file directories with state-of-the-art context window token control.",
-    techStack: ["TypeScript", "Flask", "Python", "MongoDB"],
-    githubUrl: "https://github.com/hrishikeshWani",
-    liveUrl: "https://github.com/hrishikeshWani",
+    name: "Climate Actions",
+    description: "An interactive educational dashboard tracking global climate indicators, carbon footprints, and sustainability goals. It leverages real-time environmental data streams to advocate for local action.",
+    techStack: ["HTML5", "CSS3", "JavaScript", "D3.js", "Chart.js"],
+    githubUrl: "https://github.com/harshmaru05-hash/Microproject_Climate_Actions",
+    liveUrl: "https://github.com/harshmaru05-hash/Microproject_Climate_Actions",
     imageUrl: "/src/assets/images/project_ai_1784111711043.jpg"
   }
 ];
